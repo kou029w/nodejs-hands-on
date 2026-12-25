@@ -1,6 +1,9 @@
 name: ci
 on:
   push:
+permissions:
+  contents: read
+
 jobs:
   test:
     name: Node.js v${{ matrix.node-version }}
